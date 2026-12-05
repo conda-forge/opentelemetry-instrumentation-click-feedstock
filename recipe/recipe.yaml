@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.66b3"
+  version: "0.67b1"
 
 package:
   name: opentelemetry-instrumentation-click
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/opentelemetry-instrumentation-click/opentelemetry_instrumentation_click-${{ version }}.tar.gz
-  sha256: 36fd323937e39f64da53f00e943f7408806f92c669b01a863795a10a2a5627d9
+  sha256: 2e901364c8df7525c6976c0e4bfc1aa2d35b3a0928a572337ad389ce29ae96cf
 
 build:
   number: 0
